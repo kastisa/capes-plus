@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "capes",
+  "version": "1.0.0",
+  "name": "Capes+",
+  "environment": "client",
+  "entrypoints": { "client": ["pl.capes.CapesMod"] },
+  "mixins": ["capes.mixins.json"],
+  "depends": { "fabricloader": ">=0.18.1", "minecraft": "1.21.11", "fabric-api": "*", "java": ">=21" }
+}
